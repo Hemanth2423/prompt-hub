@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Prompt Hub",
+  "version": "1.0.0",
+  "description": "Your central hub for saving, organizing, and accessing AI prompts instantly",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.supabase.co/*"
+  ],
+  "action": {
+    "default_popup": "index.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

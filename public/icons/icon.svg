@@ -1,0 +1,25 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="128" height="128" rx="24" fill="url(#gradient)"/>
+  <!-- Center hub circle -->
+  <circle cx="64" cy="64" r="12" fill="white"/>
+  <!-- Connected nodes -->
+  <circle cx="64" cy="32" r="8" fill="white" opacity="0.9"/>
+  <circle cx="96" cy="48" r="8" fill="white" opacity="0.9"/>
+  <circle cx="96" cy="80" r="8" fill="white" opacity="0.9"/>
+  <circle cx="64" cy="96" r="8" fill="white" opacity="0.9"/>
+  <circle cx="32" cy="80" r="8" fill="white" opacity="0.9"/>
+  <circle cx="32" cy="48" r="8" fill="white" opacity="0.9"/>
+  <!-- Connection lines -->
+  <line x1="64" y1="52" x2="64" y2="38" stroke="white" stroke-width="2.5" opacity="0.8"/>
+  <line x1="72" y1="58" x2="89" y2="52" stroke="white" stroke-width="2.5" opacity="0.8"/>
+  <line x1="72" y1="70" x2="89" y2="76" stroke="white" stroke-width="2.5" opacity="0.8"/>
+  <line x1="64" y1="76" x2="64" y2="90" stroke="white" stroke-width="2.5" opacity="0.8"/>
+  <line x1="56" y1="70" x2="39" y2="76" stroke="white" stroke-width="2.5" opacity="0.8"/>
+  <line x1="56" y1="58" x2="39" y2="52" stroke="white" stroke-width="2.5" opacity="0.8"/>
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+</svg>
